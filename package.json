@@ -26,26 +26,32 @@
   "ethereum": "jasmindreasond.x",
   "exports": {
     ".": {
+      "types": "./dist/index.d.mts",
       "require": "./dist/index.cjs",
       "import": "./dist/index.mjs"
     },
     "./proxy": {
+      "types": "./dist/proxy/index.d.mts",
       "require": "./dist/proxy/index.cjs",
       "import": "./dist/proxy/index.mjs"
     },
     "./proxy/client": {
+      "types": "./dist/proxy/client/index.d.mts",
       "require": "./dist/proxy/client/index.cjs",
       "import": "./dist/proxy/client/index.mjs"
     },
     "./proxy/client/user": {
+      "types": "./dist/proxy/client/proxyUser.d.mts",
       "require": "./dist/proxy/client/proxyUser.cjs",
       "import": "./dist/proxy/client/proxyUser.mjs"
     },
     "./proxy/client/onConnection": {
+      "types": "./dist/proxy/client/proxyOnConnection.d.mts",
       "require": "./dist/proxy/client/proxyOnConnection.cjs",
       "import": "./dist/proxy/client/proxyOnConnection.mjs"
     },
     "./proxy/server": {
+      "types": "./dist/proxy/server/index.d.mts",
       "require": "./dist/proxy/server/index.cjs",
       "import": "./dist/proxy/server/index.mjs"
     }
