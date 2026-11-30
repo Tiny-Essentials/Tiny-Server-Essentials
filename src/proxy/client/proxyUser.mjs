@@ -26,6 +26,7 @@ import fixProxyArgs from './proxyArgs.mjs';
  * These are updated whenever the proxy sends new data.
  *
  * @beta
+ * @since — v1.1.0
  */
 class SocketIoProxyUser extends EventEmitter {
   /** @type {EventEmitter} Internal event emitter for per-user system events */

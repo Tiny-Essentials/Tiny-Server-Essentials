@@ -3,6 +3,7 @@
  * @returns {number}
  * @throws {Error} If input is not a number
  * @throws {RangeError} If input is NaN, not finite, or out of allowed range (0–100)
+ * @since — v1.0.0
  */
 export const micVolumeFilter = (volume) => {
   if (typeof volume !== 'number') throw new Error('Volume must be a number.');

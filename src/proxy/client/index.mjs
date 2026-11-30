@@ -33,6 +33,7 @@ import fixProxyArgs from './proxyArgs.mjs';
  * When destroyed, all listeners and user references are cleaned up.
  *
  * @beta
+ * @since — v1.1.0
  */
 class SocketIoProxyClient extends EventEmitter {
   #debugMode = false;

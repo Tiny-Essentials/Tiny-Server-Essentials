@@ -3,6 +3,7 @@ import { Server as HttpsServer } from 'https';
 
 /**
  * A strict web server wrapper that accepts only Node.js HTTP or HTTPS servers.
+ * @since — v1.0.0
  */
 class TinyWebInstance {
   /** @type {string[]} */

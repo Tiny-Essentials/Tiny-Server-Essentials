@@ -38,6 +38,7 @@ import { extractIpList } from './Utils.mjs';
  * for real-time bidirectional communication.
  *
  * @class
+ * @since — v1.0.0
  */
 class TinyIo {
   /** @type {HttpServer|HttpsServer|null} */

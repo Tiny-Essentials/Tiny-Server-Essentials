@@ -15,6 +15,7 @@ import { micVolumeFilter } from './Utils.mjs';
  *
  * @class
  * @beta
+ * @since — v1.0.0
  */
 class VolumeMeter {
   #modulePath = '/js/volume-processor.js';

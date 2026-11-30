@@ -81,6 +81,7 @@ import SocketIoProxyUser from './proxyUser.mjs';
  *   Function executed when either local or proxied users connect
  *
  * @beta
+ * @since — v1.1.0
  */
 const proxyOnConnection = (io, proxy, callback) => {
   //

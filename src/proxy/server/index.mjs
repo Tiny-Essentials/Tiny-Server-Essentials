@@ -77,6 +77,7 @@ import TinyRateLimiter from '../../tiny-modules/libs/math/TinyRateLimiter.mjs';
  * without having direct access to the socket server runtime.
  *
  * @beta
+ * @since — v1.1.0
  */
 class SocketIoProxyServer extends EventEmitter {
   #isDestroyed = false;

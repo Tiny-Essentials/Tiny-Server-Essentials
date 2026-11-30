@@ -24,6 +24,7 @@ import { EventEmitter } from 'events';
  *
  * @class
  * @beta
+ * @since — v1.0.0
  */
 class TinyMediaReceiver extends EventEmitter {
   /**

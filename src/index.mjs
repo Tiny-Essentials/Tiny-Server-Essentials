@@ -17,6 +17,7 @@ import TinyIo from './TinyIo.mjs';
  * const server2 = TinyWebEssentials.Io();
  * const instance = new TinyWebEssentials.Instance();
  * ```
+ * @since — v1.0.0
  */
 class TinyWebEssentials {
   /**

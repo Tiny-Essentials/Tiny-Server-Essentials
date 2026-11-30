@@ -12,6 +12,7 @@
  * @returns {any[]} The processed or unmodified argument list
  *
  * @beta
+ * @since — v1.1.0
  */
 const fixProxyArgs = (args) => {
   return args;

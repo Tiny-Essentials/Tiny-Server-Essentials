@@ -6,6 +6,7 @@ import { micVolumeFilter } from './client/Utils.mjs';
  *
  * @param {string|string[]|null|undefined} userIp - The user ip.
  * @returns {string[]} A list of valid and normalized IPs.
+ * @since — v1.0.0
  */
 export function extractIpList(userIp) {
   /** @type {string[]} */

@@ -89,6 +89,7 @@ import TinyMediaReceiver from './TinyMediaReceiver.mjs';
  *
  * @class
  * @beta
+ * @since — v1.0.0
  */
 export class TinyStreamManager extends EventEmitter {
   #loadingDevices = false;

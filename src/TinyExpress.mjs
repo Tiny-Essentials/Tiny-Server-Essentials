@@ -43,6 +43,7 @@ import { extractIpList } from './Utils.mjs';
  * strongly-typed middleware and error-handling support.
  *
  * @class
+ * @since — v1.0.0
  */
 class TinyExpress {
   /** @typedef {import('express').Application} ExpressApp */
